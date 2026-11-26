@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Meu aplicativo pessoal">
+  <title>MeuApp</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">M</div>
+    <div>
+      <h1>MeuApp</h1>
+      <p>Seu espaço digital</p>
+    </div>
+    <span id="status" class="status">Conectado</span>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <span class="tag">SEU NOVO APLICATIVO</span>
+      <h2>Bem-vindo!</h2>
+      <p>Uma plataforma pronta para ganhar novas funcionalidades.</p>
+    </section>
+
+    <section class="panel">
+      <h3>Meu espaço</h3>
+      <p>Experimente salvar uma anotação. Ela ficará disponível mesmo offline.</p>
+      <textarea id="note" placeholder="Escreva alguma coisa..."></textarea>
+      <button id="save">Salvar anotação</button>
+      <p id="message"></p>
+    </section>
+
+    <section class="panel">
+      <h3>Informações</h3>
+      <p>Internet: <strong id="connection">Verificando...</strong></p>
+      <p>Aplicativo: <strong>Pronto para evoluir</strong></p>
+      <p>Modo: <strong>Online e offline</strong></p>
+    </section>
+  </main>
+
+  <footer>
+    MeuApp · Criado com HTML, CSS e JavaScript
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
